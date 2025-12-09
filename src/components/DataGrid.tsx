@@ -97,7 +97,7 @@ export function DataGrid({ rowData: leagues }: GridExampleProps) {
   }, []);
 
   return (
-    <div style={{ height: "750px", width: "100%" }}>
+    <div style={{ height: "600px", width: "100%" }}>
       <AgGridReact rowData={rowData} columnDefs={columnDefs} />
     </div>
   );

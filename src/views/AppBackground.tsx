@@ -10,7 +10,7 @@ export function AppBackground({ children }: { children?: React.ReactNode }) {
   );
 }
 
-const AppWrapper = styled(Box)({
+const AppWrapper = styled("div")({
   position: "relative",
   minHeight: "100vh",
   width: "100%",

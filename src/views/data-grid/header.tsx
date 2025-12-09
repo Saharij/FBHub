@@ -69,7 +69,7 @@ export function Header({ setCurrentLeague, countries, leagues }: HeaderProps) {
     <Box
       sx={{
         width: "100%",
-        minHeight: "120px",
+        minHeight: "80px",
 
         backgroundColor: COLORS.mediumDarkBlue,
         display: "flex",

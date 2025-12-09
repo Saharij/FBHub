@@ -1,7 +1,7 @@
 import { Country, LeaguesListItem, Team } from "./types";
 
 const baseUrl = "https://api-football-v1.p.rapidapi.com/v3";
-const token = "6437554d41msh4327637bb2afe19p138f34jsn78e38c02c31f";
+const token = process.env.REACT_APP_FOOTBALL_API_TOKEN || "";
 const host = "api-football-v1.p.rapidapi.com";
 
 const season = "2025";
